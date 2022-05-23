@@ -7,3 +7,8 @@
 |3|What should be the size of machine|1.5ft*1.5ft*1.5ft|||yes|
 |4|Should the machine is movable or fixed|Machine should be fixed|yes|||
 |5|what should be the weight of machine|Less than 3kg|||yes|
+|6|How much machine can cost|Less than 3000|||Yes|
+|7|What are the machine features required|It should be easily handalable||Yes||
+|8|Whether machine required the indicator to signal for the process completion|It is required||Yes||
+|9|Which type of material to be used for the constuction of machine|Machine should be non corrosive,light weight in nature|Yes|||
+|10|What should be the quantity of peanuts its should be deshelled per minutes|Minimum 1kg of peanuts it should be deshelled|||Yes|
