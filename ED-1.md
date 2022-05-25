@@ -19,6 +19,19 @@
 |15|Is there any controlling device required to operate the machine|Yes|||Yes|
 
 
+#1.2 Basic survey and requirements
+
+Table 2: Observation from a literature survey
+|Sl.No|Observation from Surveys|Requirements|
+|-----|------------------------|------------|
+|1.|Weight of Machine|It should be easy to carry and transportable|
+|2.|No of operatiopns|The machine should work fine for atleast 8 to 10 attempts|
+|3.|Cost|Machine should be built with minimum budget|
+|4.|Quantity|The machine should deshell atleast 40g per minute|
+|5.|Machine materials|Materials used should be durable and strong|
+
+
+
 
 
 
