@@ -5,5 +5,5 @@
 |1|Bhagyashree Gunayyanavarmath|Katkol, Ramdurg, Belagavi|Singing|<img src="https://user-images.githubusercontent.com/105358359/168417494-e54c7683-2acf-4872-a90a-a8a37b5d370e.jpg" width=100>|Computer Science|
 |2|Tharun V.S.|Bhagyanagar 9th Cross,Belgaum|Photography|<img src="https://github.com/tharun2703/Tharun/blob/main/IMG_0356.jpg" width=100>|Computer Science|
 |3|Rakshita Kusanale|Ugar b.k,kagwad,belagavi|Reading books|<img src="https://user-images.githubusercontent.com/105787917/169092711-3854857c-e265-4161-a128-d4f297cb6fad.jpeg" width=100>|Electronics and Communication|
-
+|4|Demanagouda Patil|Hosur road, Bailhongal||Electronics and communication|
 
