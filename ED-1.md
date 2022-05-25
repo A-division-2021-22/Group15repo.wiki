@@ -12,3 +12,5 @@
 |8|Whether machine required the indicator to signal for the process completion|It is required||Yes||
 |9|Which type of material to be used for the constuction of machine|Machine should be non corrosive,light weight in nature|Yes|||
 |10|What should be the quantity of peanuts its should be deshelled per minutes|Minimum 1kg of peanuts it should be deshelled|||Yes|
+|11|Should the machine be user friendly?|yes|yes|||
+|12|What should the capacity of machine|||yes|
