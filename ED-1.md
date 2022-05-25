@@ -2,11 +2,11 @@
 ## **TEAM NUMBER-15**
 |SR.NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
 |----|---------|---------|----|----|---|
-|1|Which type of machine you want|The machine should be deshelling the peanuts||yes||
-|2|Should the machine be automatic or semi automatic or manual|Machine should be automaic|yes|||
-|3|What should be the size of machine|1.5ft*1.5ft*1.5ft|||yes|
+|1|Which type of machine you want|The machine should be deshelling the peanuts||Yes||
+|2|Should the machine be automatic or semi automatic or manual|Machine should be automaic|Yes|||
+|3|What should be the size of machine|1.5ft*1.5ft*1.5ft|||Yes|
 |4|Should the machine is movable or fixed|Machine should be fixed|yes|||
-|5|what should be the weight of machine|Less than 3kg|||yes|
+|5|what should be the weight of machine|Less than 3kg|||Yes|
 |6|How much machine can cost|Less than 3000|||Yes|
 |7|What are the machine features required|It should be easily handalable||Yes||
 |8|Whether machine required the indicator to signal for the process completion|It is required||Yes||
