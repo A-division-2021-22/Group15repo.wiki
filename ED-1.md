@@ -10,7 +10,8 @@
 |6|How much machine can cost|Less than 3000|||Yes|
 |7|What are the machine features required|It should be easily handalable||Yes||
 |8|Whether machine required the indicator to signal for the process completion|It is required||Yes||
-|9|Which type of material to be used for the constuction of machine|Machine should be non corrosive,light weight in nature|Yes|||
+|9|Which type of material to be used for the construction of machine|Machine should be non corrosive,light weight in nature|Yes|||
 |10|What should be the quantity of peanuts its should be deshelled per minutes|Minimum 1kg of peanuts it should be deshelled|||Yes|
-|11|Should the machine be user friendly?|yes|yes|||
-|12|What should the capacity of machine||||yes|
+|11|Should the machine be user friendly?|Yes|Yes|||
+|12|What should the capacity of machine||||Yes|
+|13|Whether the machine is heat resistant|Yes|Yes|||
