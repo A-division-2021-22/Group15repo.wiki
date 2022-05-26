@@ -1,8 +1,8 @@
 # 1.1 Question and Answer
 
-<i><b>Question and answers</b></i>
+<i><b>Question and Answers</b></i>
 
-|SR.NO|QUESTIONS|ANSWERS|OBJECTIVE/FUNCTION/CONSTRAINT|
+|SR.NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
 |-----|---------|-------|---|
 |1|Which type of machine you want|The machine should be deshelling the peanuts|Function|
 |2|Should the machine be automatic or semi automatic or manual|Machine should be automaic|Objective|
@@ -23,7 +23,7 @@
 
 # 1.2 Basic survey and requirements
 
-<i><b>Table 2: Observation from a literature survey</b></i>
+<i><b>Table 2: Observation from a Literature Survey</b></i>
 
 |SL. NO.|OBSERVATION FROM SURVEY|REQUIREMENTS|
 |-----|------------------------|------------|
