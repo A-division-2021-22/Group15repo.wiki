@@ -1,5 +1,4 @@
-# ED-1
-## TEAM NUMBER-15
+# 1.1 Question and Answers
 |SR.NO|QUESTIONS|ANSWERS|OBJECTIVE/FUNCTION/CONSTRAINT|
 |-----|---------|-------|---|
 |1|Which type of machine you want|The machine should be deshelling the peanuts|Function|
