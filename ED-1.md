@@ -1,7 +1,7 @@
 # ED-1
 ## **TEAM NUMBER-15**
-|SR.NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
-|-----|---------|-------|---------|--------|----------|
+|SR.NO|QUESTIONS|ANSWERS|OBJECTIVE/FUNCTION/CONSTRAINT|
+|-----|---------|-------|---|
 |1|Which type of machine you want|The machine should be deshelling the peanuts|function|
 |2|Should the machine be automatic or semi automatic or manual|Machine should be automaic|objective|
 |3|What should be the size of machine|1.5ft*1.5ft*1.5ft|constraint|
