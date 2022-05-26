@@ -19,10 +19,11 @@
 |15|Is there any controlling device required to operate the machine|Yes|||Yes|
 
 
-#1.2 Basic survey and requirements
+# 1.2 Basic survey and requirements
 
-Table 2: Observation from a literature survey
-|Sl.No.|Observation from Surveys|Requirements|
+<i><b>Table 2: Observation from a literature survey</b></i>
+
+|SL. NO.|OBSERVATION FROM SURVEY|REQUIREMENTS|
 |-----|------------------------|------------|
 |1.|Weight of Machine|It should be easy to carry and transportable|
 |2.|No of operations|The machine should work fine for at least 8 to 10 attempts|
@@ -31,13 +32,13 @@ Table 2: Observation from a literature survey
 |5.|Machine materials|Materials used should be durable and strong|
 
 
-#1.3 Identifying Client's Objectives
+# 1.3 Identifying Client's Objectives
 
 <i>Prepare a list of design objectives</i>
 
-Table 3: Objectives Identified
+<i><b>Table 3: Objectives Identified</b></i>
 
-|Sl. No.|Objectives|
+|SL. NO.|OBJECTIVES|
 |-------|----------|
 |1.|Machine should be automatic|
 |2.|Portable and light weight|
@@ -47,7 +48,7 @@ Table 3: Objectives Identified
 
 Problem definition version 1.1:-
 
-<i>Design a automatic machine peanut deshelling machine which is portable and light weight having a good quality build and is user friendly and provides good quality and consistent output</i>
+<i>"Design a automatic machine peanut deshelling machine which is portable and light weight having a good quality build and is user friendly and provides good quality and consistent output"</i>
 
 
 
