@@ -1,4 +1,7 @@
-# 1.1 Question and Answers
+# 1.1 Question and Answer
+
+<i><b>Question and answers</b></i>
+
 |SR.NO|QUESTIONS|ANSWERS|OBJECTIVE/FUNCTION/CONSTRAINT|
 |-----|---------|-------|---|
 |1|Which type of machine you want|The machine should be deshelling the peanuts|Function|
