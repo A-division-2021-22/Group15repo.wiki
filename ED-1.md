@@ -34,8 +34,6 @@
 
 # 1.3 Identifying Client's Objectives
 
-<i>Prepare a list of design objectives</i>
-
 <i><b>Table 3: Objectives Identified</b></i>
 
 |SL. NO.|OBJECTIVES|
