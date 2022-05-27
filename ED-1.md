@@ -2,7 +2,7 @@
 
 <i><b>Question and Answers</b></i>
 
-|SR.NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
+|SR.NO|QUESTIONS|ANSWERS|OBJECTIVE/FUNCTION/CONSTRAINT|
 |-----|---------|-------|---|
 |1|Which type of machine you want|The machine should be deshelling the peanuts|Function|
 |2|Should the machine be automatic or semi automatic or manual|Machine should be automaic|Objective|
@@ -11,14 +11,14 @@
 |5|What should be the weight of machine|Less than 3kg|Constraint|
 |6|How much machine can cost|Less than 3000|Constraint|
 |7|What are the machine features required|It should be easily handalable|Function|
-|8|Whether machine required the indicator to signal for the process completion|It is required||Function|
+|8|Whether machine required the indicator to signal for the process completion|It is required|Function|
 |9|Which type of material to be used for the construction of machine|Machine should be non corrosive,light weight in nature|Objective|
 |10|What should be the quantity of peanuts its should be deshelled per minutes|Minimum 1kg of peanuts it should be deshelled|Constraint|
 |11|Should the machine be user friendly?|Machine should be user friendly|Objective|
 |12|What should the capacity of machine||Constraints|
-|13|Whether the machine is heat resistant|Yes|Objective|
+|13|Whether the machine is heat resistant|It should be heat resistance|Objective|
 |14|How the machine should work|It should be easily handalable|Objective|
-|15|Is there any controlling device required to operate the machine|Yes|||Yes|
+|15|Is there any controlling device required to operate the machine|It should be required|Objective|
 
 
 # 1.2 Basic survey and requirements
@@ -49,6 +49,23 @@
 Problem definition version 1.1:-
 
 <i>"Design a automatic machine peanut deshelling machine which is portable and light weight having a good quality build and is user friendly and provides good quality and consistent output"</i>
+
+#1.4 Identify constraints
+
+<i><b>Table 4:Identified constraints</b></i>
+
+|SL. NO.|CONSTRAINTS|
+|--|------------|
+|01.|1.5ft*1.5ft*1.5ft size|
+|02.|Machine should be less than 3 kg weighted|
+|03.|Cost of the machine should be within less than Rs-3000|
+|04.|Minimum 1 Kg of peanuts its should be deshelled|
+|05.||
+
+Problem defination version 1.2:-
+
+<i>"Design a automatic machine peanuts deshelling machine which is portable and light weight having a good quality build and is user friendly and provides good quality and consistent output.Machine must not exceed the volume of 3.375 cubic feets, machine should be less than 3 kg weighted,budget to build should not exceed Rs.3000,should be able to minimum 1 kg of peanuts deshelled per minute"</i>
+
 
 
 
