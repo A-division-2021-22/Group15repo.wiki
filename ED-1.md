@@ -75,6 +75,7 @@ Problem defination version 1.2:-
 |3|machine should indicate that process has been completed to the user|
 
 # Problem definition version 1.3:
+Design a automatic deshelling machine which is able to deshell the peanuts and do clean and hygienic deshelling process.the machine should be user friendly the machine should not exceed volume of 4cubic feet,and should be able to deshell the peanuts of 1kg per minute. and budget to build should not exceed 3000.the should work for 3hours continuosly.alert the user after deshelling process for every kg of peanuts.machine should be heat resistance and it should be non corrosive in nature.
 
 
  
