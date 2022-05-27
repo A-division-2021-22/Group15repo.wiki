@@ -66,7 +66,14 @@ Problem defination version 1.2:-
 
 <i>"Design a automatic machine peanuts deshelling machine which is portable and light weight having a good quality build and is user friendly and provides good quality and consistent output.Machine must not exceed the volume of 3.375 cubic feets, machine should be less than 3 kg weighted,budget to build should not exceed Rs.3000,should be able to minimum 1 kg of peanuts deshelled per minute"</i>
 
-
+# Establish Function
+### Identified Functions
+|SR.NO|FUNCTIONS|
+|---|------------|
+|1|The machine should be deshelling the peanuts|
+|2|It should be easily handlabel|
+|3|machine should indicate that process has been completed to the user|
+ 
 
 
 
