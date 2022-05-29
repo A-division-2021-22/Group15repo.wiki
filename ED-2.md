@@ -7,4 +7,4 @@
 |4|After deshelling the peanuts seperate the nut and shell |
 |5|Move the nuts towards withdrawal section|
 |6|Release the nuts|
-|7| Indicate the process complition|
+|7| Indicate the process completion|
