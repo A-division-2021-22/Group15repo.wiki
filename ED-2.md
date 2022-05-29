@@ -1,13 +1,10 @@
 # 2.1 Establishing Function
 |SI.NO|  FUNCTION    |
 |-----|------------|
-|1||
-|2||
-|3||
-|4||
-|5||
-|6||
-|7||
-|8||
-|9||
-|10||
+|1|Sense the peanuts|
+|2|Move the peanuts towards deshelling section|
+|3|Start deshelling the peanuts|
+|4|After deshelling the peanuts seperate the nut and shell |
+|5|Move the nuts towards withdrawal section|
+|6|Release the nuts|
+|7| Indicate the process complition|
