@@ -13,3 +13,8 @@
 
 <img src="https://github.com/A-division-2021-22/Group15repo/blob/main/Flowchart.jpeg" width=600>
 
+# 2.5 Establishing Means Morphological chart
+
+||Function|Mean 1|Mean 2|Mean 3|mean 4|
+|--|------|----|-----|-------|---------| 
+
