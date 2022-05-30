@@ -8,3 +8,7 @@
 |5|Move the nuts towards withdrawal section|
 |6|Release the nuts|
 |7| Indicate the process completion|
+
+# 2.2 Function Tree
+
+
