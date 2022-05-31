@@ -21,7 +21,8 @@
 |sensor|infrared sensor<img src="https://user-images.githubusercontent.com/105358359/170984011-7aca2b33-b875-4c93-aaa9-48c279842a9b.jpeg" width=100>| infrared sensor<img src="https://user-images.githubusercontent.com/105358359/170984248-ddb2640a-d00a-417c-806d-6d0c87f127dc.jpeg" width=100>|Ultrasonic sensor<img src="https://user-images.githubusercontent.com/105358359/170985371-14291936-3381-4ec1-a59c-7304a9adc44e.jpeg" width=100>|proximity<img src="https://user-images.githubusercontent.com/105358359/170985808-35156c1e-d23f-4597-8938-a10b31ed3963.jpeg" width=100>|photo electric sensor<img src="https://user-images.githubusercontent.com/105358359/170985938-59135782-da6b-44c3-8750-650d49e41363.jpeg" width=100|
 | BASE SHEET|Acrylic sheet![](https://github.com/A-division-2021-22/Group15repo/blob/main/acrylic-sheets-500x500.jpg?raw=true)|Foam sheet![](https://github.com/A-division-2021-22/Group15repo/blob/main/foam-sheet-500x500.jpg?raw=true)| Wooden Sheet ![](https://github.com/A-division-2021-22/Group15repo/blob/main/wodd.jpg?raw=true)||                                                        
 |Power source|Battery ![](https://github.com/A-division-2021-22/Group15repo/blob/main/battery.jpg?raw=true)|Plug ![](https://github.com/A-division-2021-22/Group15repo/blob/main/plug.jpg?raw=true)|
-| Motors | Stepper motor ![](https://github.com/A-division-2021-22/Group15repo/blob/main/stepper%20motor.jpg?raw=true)| Servo motor 
+| Motors | Stepper motor ![](https://github.com/A-division-2021-22/Group15repo/blob/main/stepper%20motor.jpg?raw=true)| Servo motor ![](https://github.com/A-division-2021-22/Group15repo/blob/main/servo%20motor.jpg?raw=true)
+
 
 
 
