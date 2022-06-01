@@ -11,7 +11,11 @@
 
 # 2.2 Function Tree
 
-<img src="https://github.com/A-division-2021-22/Group15repo/blob/main/Flowchart.jpeg" width=600>
+<img src="https://github.com/A-division-2021-22/Group15repo/blob/main/Flowchart.jpeg" width=800>
+
+# 2.3 Clustering
+
+<img src="https://github.com/A-division-2021-22/Group15repo/blob/main/Flowchart.jpeg" width=800>
 
 # 2.4 Sub System Identified
 |    |                     |
