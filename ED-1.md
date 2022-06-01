@@ -13,12 +13,11 @@
 |7|What are the machine features required|It should be easily handalable|Function|
 |8|Whether machine required the indicator to signal for the process completion|It is required|Function|
 |9|Which type of material to be used for the construction of machine|Machine should be non corrosive,light weight in nature|Objective|
-|10|What should be the quantity of peanuts its should be deshelled per minutes|Minimum 1kg of peanuts it should be deshelled|Constraint|
-|11|Should the machine be user friendly?|Machine should be user friendly|Objective|
-|12|What should the capacity of machine||Constraints|
-|13|Whether the machine is heat resistant|It should be heat resistance|Objective|
-|14|How the machine should work|It should be easily handalable|Objective|
-|15|Is there any controlling device required to operate the machine|It should be required|Objective|
+|10|Should the machine be user friendly?|Machine should be user friendly|Objective|
+|11|What should the capacity of machine|It should deshell the 200gm of peanuts per minute|Constraint|
+|12|Whether the machine is heat resistant|It should be heat resistance|Objective|
+|13|How the machine should work|It should be easily handalable|Objective|
+|14|Is there any controlling device required to operate the machine|It should be required|Objective|
 
 
 # 1.2 Basic survey and requirements
@@ -59,8 +58,7 @@ Problem definition version 1.1:-
 |01.|1.5ft*1.5ft*1.5ft size|
 |02.|Machine should be less than 3 kg weighted|
 |03.|Cost of the machine should be within less than Rs-3000|
-|04.|Minimum 1 Kg of peanuts its should be deshelled|
-|05.||
+|04.|Minimum 200gm of peanuts its should be deshelled|
 
 Problem defination version 1.2:-
 
