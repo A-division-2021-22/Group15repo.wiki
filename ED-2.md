@@ -12,11 +12,14 @@
 # 2.2 Function Tree
 
 <img src="https://github.com/A-division-2021-22/Group15repo/blob/main/Flowchart.jpeg" width=600>
+
 # 2.4 Sub System Identified
-  1.
-  2.Peanuts deshelling unit
-  3.Interface unit
-  4.separate the peanuts
+
+|----|---------------------|
+ | 1.|                      |
+ | 2.|Peanuts deshelling unit|
+ | 3.|Interface unit|
+ | 4.|separate the peanuts|
 # 2.5 Establishing Means Morphological chart
 
 |Function|Mean 1|Mean 2|Mean 3|mean 4|
