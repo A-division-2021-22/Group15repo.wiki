@@ -40,12 +40,12 @@
 |SL. NO.|OBJECTIVES|
 |-------|----------|
 |1.|Machine should be automatic|
-|2.|machine should be fixed|
-|3.|machine should be non corrosive ,light weight|
-|4.|machine should be User quality|
-|5.|it should be heat resistance|
-|6.|it should be easily handlable|
-|7.|it machine should have controlling device|
+|2.|Machine should be fixed|
+|3.|Machine should be non corrosive ,light weight|
+|4.|Machine should be User quality|
+|5.|It should be heat resistance|
+|6.|It should be easily handlable|
+|7.|It machine should have controlling device|
 
 Problem definition version 1.1:-
 
