@@ -40,10 +40,12 @@
 |SL. NO.|OBJECTIVES|
 |-------|----------|
 |1.|Machine should be automatic|
-|2.|Portable and light weight|
-|3.|Good quality|
-|4.|User quality|
-|5.|Good quality and consistent output|
+|2.|machine should be fixed|
+|3.|machine should be non corrosive ,light weight|
+|4.|machine should be User quality|
+|5.|it should be heat resistance|
+|6.|it should be easily handlable|
+|7.|it machine should have controlling device|
 
 Problem definition version 1.1:-
 
@@ -73,7 +75,7 @@ Problem defination version 1.2:-
 |3|machine should indicate that process has been completed to the user|
 
 # Problem definition version 1.3:
-Design a automatic deshelling machine which is able to deshell the peanuts and do clean and hygienic deshelling process.the machine should be user friendly the machine should not exceed volume of 4cubic feet,and should be able to deshell the peanuts of 1kg per minute. and budget to build should not exceed 3000.the machine should work for 3hours continuosly.alert the user after deshelling process for every kg of peanuts.machine should be heat resistance and it should be non corrosive in nature.
+<i>"Design a automatic deshelling machine which is able to deshell the peanuts and do clean and hygienic deshelling process.the machine should be user friendly the machine should not exceed volume of 4cubic feet,and should be able to deshell the peanuts of 1kg per minute. and budget to build should not exceed 3000.the machine should work for 3hours continuosly.alert the user after deshelling process for every kg of peanuts.machine should be heat resistance and it should be non corrosive in nature"</i>
 
 
  
