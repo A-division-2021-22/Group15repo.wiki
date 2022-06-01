@@ -19,9 +19,9 @@
 
 # 2.4 Sub System Identified
 
-1.Peanuts deshelling unit
-2.Interface unit
-3.Separate the peanuts
+1. Peanuts deshelling unit<br>
+2. Interface unit<br>
+3. Separate the peanuts
 
 # 2.5 Establishing Means Morphological chart
 
