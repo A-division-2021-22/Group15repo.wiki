@@ -20,6 +20,6 @@ Objectives with weightages are:
 |Easy to use|8|datum|+|||
 |Maintenance|8|datum|+|||
 |Space|6|datum|++||| 
-|+ Score||||||
-|- Score||||||
-|Total||||||
+|+ Score|||61|||
+|- Score|||-7|||
+|Total|||54|||
