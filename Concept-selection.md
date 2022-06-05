@@ -17,7 +17,7 @@ Objectives with weightages are:
 |Cost||||||
 |Installation||||||
 |Safety|||||||
-|Easy to ues||||||
+|Easy to use||||||
 |Maintenance||||||
 |Space|||||| 
 |+ Score||||||
