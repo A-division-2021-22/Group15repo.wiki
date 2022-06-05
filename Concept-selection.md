@@ -13,13 +13,13 @@ Objectives with weightages are:
 #b.Pugh Chart
 |Design objective|Weight |Design Concept -01|Design Concept-02|Design Concept-03|Design concept-04|
 |----------------|---------------|-------------|--------------|---------------|------------------|
-|Aesthetics||||||
-|Cost||||||
-|Installation||||||
-|Safety|||||||
-|Easy to use||||||
-|Maintenance||||||
-|Space|||||| 
+|Aesthetics||datum||||
+|Cost||datum||||
+|Installation||datum||||
+|Safety||datum|||||
+|Easy to use||datum||||
+|Maintenance||datum||||
+|Space||datum|||| 
 |+ Score||||||
 |- Score||||||
 |Total||||||
