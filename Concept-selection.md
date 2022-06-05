@@ -14,7 +14,7 @@ Objectives with weightages are:
 |Design objective|Weight |Design Concept -01|Design Concept-02|Design Concept-03|Design concept-04|
 |----------------|---------------|-------------|--------------|---------------|------------------|
 |Aesthetics|5|datum|++|||
-|Cost|7|datum|+|||
+|Cost|7|datum|-|||
 |Installation|5|datum|+|||
 |Safety|9|datum|++||||
 |Easy to use|8|datum|+|||
