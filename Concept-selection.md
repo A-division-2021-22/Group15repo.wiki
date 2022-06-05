@@ -20,3 +20,6 @@ Objectives with weightages are:
 |Easy to ues||||||
 |Maintenance||||||
 |Space|||||| 
+|+ Score||||||
+|- Score||||||
+|Total||||||
