@@ -1,61 +1,54 @@
-Acrylic sheet density=1.15-1.19g/cm^3
+Wood density=0.2 - 1.2g/cm^3
 
 Number of crashers=2
 
-Material used for crashers=steel
-Density of steel=7.85g/cm^3
+Material used for crashers=wood
+Density of wood=0.63-0.75g/cm^3
 
 Dc motor of 12v,300mA
 No. of Dc motor required=2
 
-Load calculation:-
+### Load Calculation:-
 
-Volume=length * breadth * thickness
-Mass=density * volume
- 
-Total volume of feeder
+Mass of collector(wood)=3.5kg
 
-V1=15 * 10 * 0.5
-V1=75cm^3
-V1=V2=V3=V4;
+Mass of dustpin closer=0.092kg
 
-Volume of crashers
+Mass of input part=0.250kg
 
-V5=10 * 2 * 1
-V5=20cm^3
+Mass of middle input closer(wood)=1kg
 
-Mass of feeder
+Mass of middle part=4.4kg
 
-Density * volume
-M1=V1 * density
-M1=75 * 1.15
-M1=0.08625kg
-M1=M2=M3=M4
+Mass of PVC pipe=300g=0.36kg
 
-Mass of crashers
+Mass of mesh=500g=0.5kg
 
-M5=V5 * density
-M5=20 * 7.85
-M5=0.157kg
-M5=M6
+Mass of 2 crashers=2.4kg
 
-Total mass(M)=M1+M2+M3+M4+M5+M6
-M=0.659KG
+Total mass of the crashers=mass of crashers + mass of peanuts
+                          =2.4 + 0.05
+                          =2.45kg
 
-LSM=M/2
-LSM=0.659/2
-LSM=0.329kg
+Force = total mass of the crashers * coefficient friction of wood
+      =2.45 * 0.25
+      =0.6125kg
 
-Radius of DC motor=3cm
+Torque = force * radius * factor of safety
+       =0.6125 * 1.5 * 1.5
+       =1.37/2
+       =0.685kg/cm
 
-Coefficient of friction=0.85
+Total mass of the mesh=mass of the mesh + mass of peanuts
+                      =0.5 + 0.05
+                      =0.55kg
 
-Factor of safety=1.5
-F=M * 0.85
-F=0.279kg
+Force = total mass of the mesh * coefficient friction of plastic
+      =0.55 * 0.4
+      =0.22kg/cm
 
-T=F * r * 1.5
-T=0.279 * 3 * 1.5
-T=1.255kg-cm
+Torque = force * radius * factor of safety
+       =0.22 * 1.5 * 1.5
+       =0.495kg/cm
+### Power Calculation:-
 
-Motor required 200 rpm
