@@ -39,6 +39,8 @@ Torque = force * radius * factor of safety
        =1.37/2
        =0.685kg/cm
 
+Motor required 300 rpm
+
 Total mass of the mesh=mass of the mesh + mass of peanuts
                       =0.5 + 0.05
                       =0.55kg
@@ -50,5 +52,10 @@ Force = total mass of the mesh * coefficient friction of plastic
 Torque = force * radius * factor of safety
        =0.22 * 1.5 * 1.5
        =0.495kg/cm
+
+Motor required 1000 rpm
+
 ### Power Calculation:-
+
+
 
