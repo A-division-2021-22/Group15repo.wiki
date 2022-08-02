@@ -57,5 +57,8 @@ Motor required 1000 rpm
 
 ### Power Calculation:-
 
+For 5V ,
+
+
 
 
