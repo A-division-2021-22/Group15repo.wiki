@@ -13,6 +13,22 @@ When Brad goes to repairs the bike, he finds out the customer had specifically r
 ## 1.What is the Ethical Dilemma in the Case study?
 ## 2.What are the possible solution?
 ## 3.Mention which solution did you choose? justify by relating it to NSPE canons/code of ethics.
+
+
+## Member 1.
+Name: Bhagyashree Gunayyanavarmath
+
+Roll no:136
+
+USN: 02FE21BCS020
+
+<img src="https://user-images.githubusercontent.com/105358359/185932708-2ee4dbc4-4290-4ae1-b5f0-d141a5cda735.jpg" width=500 height=500>
+
+
+
+
+
+
      
 
 
