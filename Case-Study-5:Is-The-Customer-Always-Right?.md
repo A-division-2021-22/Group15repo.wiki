@@ -1,4 +1,4 @@
-# Case Study 5:Is The Customer Always Right?
+## # Case Study 5:Is The Customer Always Right?
 
  Brad is production engineer at a bicycle company. Part of his job includes inspecting broken bikes and drafting the design plans for their repair.
               One day, Brad receives instruction from his supervisor to repair a bike whose brake cables had snapped. when Brad inspect the bike, he notices the cables had snapped because they were made from low quality material. He suspects that his bike had been custom designed ,and that the customer simply did not know what material would be best suited for the brake cables. therefore, when brad drafts his design plans for the repairs of the bike, he incorporates a more durable material for the cables.
@@ -23,6 +23,15 @@ Roll no:136
 USN: 02FE21BCS020
 
 <img src="https://user-images.githubusercontent.com/105358359/185932708-2ee4dbc4-4290-4ae1-b5f0-d141a5cda735.jpg" width=500 height=500>
+
+## Member 2.
+Name: Rakshita Kusanale
+
+Roll no:123
+
+USN: 02FE21BEC069
+
+![case study image](https://user-images.githubusercontent.com/105787917/185956621-046a2ac3-c02b-43ba-9769-5f81d558affa.jpeg)
 
 
 
