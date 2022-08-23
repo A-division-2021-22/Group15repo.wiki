@@ -31,7 +31,7 @@ Roll no:123
 
 USN: 02FE21BEC069
 
-<img src="https://user-images.githubusercontent.com/105787917/185956621-046a2ac3-c02b-43ba-9769-5f81d558affa.jpeg" width=500 height=500)
+<img src="https://user-images.githubusercontent.com/105787917/185956621-046a2ac3-c02b-43ba-9769-5f81d558affa.jpeg" width=500 height=500>
 
 ## Member 3
 Name: Demangouda Patil
