@@ -33,6 +33,23 @@ USN: 02FE21BEC069
 
 ![case study image](https://user-images.githubusercontent.com/105787917/185956621-046a2ac3-c02b-43ba-9769-5f81d558affa.jpeg)
 
+## Member 3
+Name: Demangouda Patil
+
+Roll No:122
+
+USN: 02FE21BEC029
+
+<img src="https://raw.githubusercontent.com/A-division-2021-22/Group15repo/c7bb22cc2b6473edeca36dfcb4f2ab2886c6c10e/WhatsApp%20Image%202022-08-23%20at%209.45.45%20AM.jpeg">
+
+
+## Member 4
+Name: Tharun V.S.
+
+Roll No: 142
+USN: 02FE21BCS100
+
+<img src="https://raw.githubusercontent.com/A-division-2021-22/Group15repo/c7bb22cc2b6473edeca36dfcb4f2ab2886c6c10e/WhatsApp%20Image%202022-08-23%20at%209.45.46%20AM.jpeg">
 
 
 
